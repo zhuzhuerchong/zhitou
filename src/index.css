@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-primary: #2F6BFF;
+  --color-primary-dark: #1F4ED8;
+  --color-rise: #00B15D;
+  --color-fall: #FF4D4F;
+  --color-neutral: #8C8C8C;
+  --color-bg: #F7F8FA;
+  --color-card: #FFFFFF;
+  --color-border: #E6E8EC;
+  --color-text: #1C1C1E;
+  --color-subtext: #666C7A;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text antialiased selection:bg-primary/20;
+  }
+}
+
+@layer components {
+  .section-card {
+    @apply bg-card rounded-xl border border-border shadow-sm overflow-hidden;
+  }
+  
+  .badge-technical {
+    @apply px-2 py-0.5 bg-primary/5 text-primary text-[9px] rounded font-bold uppercase tracking-widest;
+  }
+
+  .field-label {
+    @apply text-[10px] font-bold text-subtext uppercase tracking-widest;
+  }
+}

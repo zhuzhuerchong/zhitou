@@ -1,0 +1,6 @@
+{
+  "name": "智投君 - AI智能投研助手",
+  "description": "基于AI的智能股票推荐、深度行情分析及投教辅助工具。通过自然语言研报摘要和实时异动捕捉，助您看透市场。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI智能推荐", "深度行情分析", "新手投教", "异动预警"]
+}
